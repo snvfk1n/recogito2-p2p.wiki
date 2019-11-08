@@ -8,7 +8,7 @@ Introduce into the general idea of collaboration software, peer-to-peer (P2P) da
 
 Participants will be asked to provide demographic information (email address, name, age, knowledge of collaboration tools, etc.). Furthermore, they will be asked to agree to the privacy policy regarding the use of their personal data as well as any digital measurements and analytics made during the study.
 
-# First Part
+# First Part (40 minutes)
 
 During the first part of the study, participants will be asked to work on a part of a resource (i.e. a text or an IIIF document). They will use the 'regular' Recogito, where collaboration on annotating resources is provided, but not in realtime and stored in a centralized database.
 
@@ -24,7 +24,7 @@ Let participants work on the resources (freely, without interception).
 
 Hand out (digitally) the pre-treatment survey (Google Forms) for gathering feedback on their collaboration experience.
 
-# Second Part
+# Second Part (40 minutes)
 
 The second part will ask participants to continue their work, but with different storage – annotations will be shared throughout the P2P network, in real-time.
 
