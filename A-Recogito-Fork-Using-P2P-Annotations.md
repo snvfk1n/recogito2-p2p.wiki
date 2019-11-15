@@ -1,0 +1,1 @@
+Hello! This is a document/writings collection related to research on peer-to-peer (P2P) systems with digital annotation. For more information, please refer to the respective project pages (blog, https://kassel.works/thesis; code, https://github.com/falafeljan/from-me-to-you).
